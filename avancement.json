@@ -2375,16 +2375,275 @@
    2002,
    2001,
    2000
+  ],
+  "AYWD": [
+   2026
+  ],
+  "PAWB": [
+   2026
+  ],
+  "ZHSY": [
+   2026
+  ],
+  "ZSWF": [
+   2026
+  ],
+  "ZSWH": [
+   2026
+  ],
+  "YBWP": [
+   2026
+  ],
+  "YWLG": [
+   2026
+  ],
+  "ZGSY": [
+   2026
+  ],
+  "WATU": [
+   2026
+  ],
+  "ZSWA": [
+   2026
+  ],
+  "HKNW": [
+   2007
+  ],
+  "YWTN": [
+   2026
+  ],
+  "RKNW": [
+   2016,
+   2015,
+   2014,
+   2013,
+   2012
+  ],
+  "NVSW": [
+   2026
+  ],
+  "NLWW": [
+   2016,
+   2015,
+   2014,
+   2013
+  ],
+  "PAWM": [
+   2002,
+   2001,
+   2000
+  ],
+  "ZUMT": [
+   2026
+  ],
+  "WAVV": [
+   2026
+  ],
+  "PANA": [
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "ZPWS": [
+   2026
+  ],
+  "WAWD": [
+   2026
+  ],
+  "RPUN": [
+   2026
+  ],
+  "YWDH": [
+   2026
+  ],
+  "OPNH": [
+   2026
+  ],
+  "ZSWZ": [
+   2022,
+   2019,
+   2017,
+   2016,
+   2011,
+   2010,
+   2009,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003
+  ],
+  "ZKWS": [
+   2026
+  ],
+  "EGEW": [
+   2026
+  ],
+  "ZUWS": [
+   2026
+  ],
+  "PFWS": [
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "NZWS": [
+   2026
+  ],
+  "ZBUH": [
+   2026
+  ],
+  "YWLU": [
+   2026
+  ],
+  "ZSWY": [
+   2026
+  ],
+  "ZBXZ": [
+   2026
+  ],
+  "HSWW": [
+   2026
+  ],
+  "ZSWX": [
+   2017,
+   2016,
+   2014,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "ZGWZ": [
+   2026
+  ],
+  "FYWB": [
+   2000
+  ],
+  "AYWK": [
+   2024,
+   2023,
+   2022,
+   2021,
+   2020,
+   2019
+  ],
+  "PAEW": [
+   2026
+  ],
+  "ZUWX": [
+   2026
+  ],
+  "YWHA": [
+   2026
+  ],
+  "ZHXY": [
+   2026
+  ],
+  "SBCH": [
+   2004,
+   2003
+  ],
+  "ZHXF": [
+   2026
+  ],
+  "ZUXC": [
+   2026
+  ],
+  "ZBXH": [
+   2026
+  ],
+  "VLXK": [
+   2026
+  ],
+  "CYAQ": [
+   2026
+  ],
+  "CZWH": [
+   2026
+  ],
+  "SEMC": [
+   2011,
+   2007,
+   2002,
+   2001,
+   2000
+  ],
+  "YYMI": [
+   2026
+  ],
+  "ZLXN": [
+   2026
+  ],
+  "CZFG": [
+   2026
+  ],
+  "MHPR": [
+   2023,
+   2022,
+   2021,
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
- "aeroports_ranges": 341,
- "aeroports_restants": 65,
- "restants": 65,
- "fichiers": 7680,
- "bulletins": 68381164,
- "taille_mo": 887.4,
+ "aeroports_ranges": 363,
+ "aeroports_restants": 0,
+ "restants": 0,
+ "fichiers": 8186,
+ "bulletins": 72312221,
+ "taille_mo": 937.4,
  "plein": false,
  "sans_donnees": [
   "AGGL",
@@ -2397,8 +2656,13 @@
   "AYTB",
   "AYTI",
   "AYTU",
+  "AYWD",
+  "CYAQ",
+  "CZFG",
+  "CZWH",
   "DISP",
   "EGER",
+  "EGEW",
   "FASS",
   "FASZ",
   "FBSW",
@@ -2412,6 +2676,7 @@
   "HASR",
   "HATP",
   "HSNN",
+  "HSWW",
   "HTSN",
   "HTSY",
   "KSKX",
@@ -2433,6 +2698,9 @@
   "NVSH",
   "NVST",
   "NVSV",
+  "NVSW",
+  "NZWS",
+  "OPNH",
   "OPQT",
   "OPRK",
   "OPSK",
@@ -2440,8 +2708,10 @@
   "OYSN",
   "OYSQ",
   "OYTZ",
+  "PAEW",
   "PAKA",
   "PALT",
+  "PAWB",
   "PPCT",
   "RJSD",
   "RKJY",
@@ -2451,6 +2721,7 @@
   "RPSP",
   "RPSV",
   "RPUH",
+  "RPUN",
   "RPUT",
   "RPUV",
   "RPVA",
@@ -2509,6 +2780,7 @@
   "VEUK",
   "VGSD",
   "VISV",
+  "VLXK",
   "VNDT",
   "VNSK",
   "VNTJ",
@@ -2543,6 +2815,9 @@
   "WATG",
   "WATK",
   "WATR",
+  "WATU",
+  "WAVV",
+  "WAWD",
   "WAYB",
   "WAYY",
   "WBKM",
@@ -2551,6 +2826,7 @@
   "WITK",
   "WMBT",
   "WPDB",
+  "YBWP",
   "YMAA",
   "YQLP",
   "YSGE",
@@ -2559,12 +2835,28 @@
   "YTNG",
   "YTNK",
   "YWBS",
+  "YWDH",
+  "YWHA",
+  "YWLG",
+  "YWLU",
+  "YWTN",
+  "YYMI",
   "ZBSG",
   "ZBSN",
   "ZBTL",
   "ZBUC",
+  "ZBUH",
+  "ZBXH",
+  "ZBXZ",
+  "ZGSY",
+  "ZGWZ",
   "ZHJZ",
+  "ZHSY",
+  "ZHXF",
+  "ZHXY",
+  "ZKWS",
   "ZLTS",
+  "ZLXN",
   "ZLYL",
   "ZMBN",
   "ZMDN",
@@ -2572,10 +2864,19 @@
   "ZMUL",
   "ZPSM",
   "ZPTC",
+  "ZPWS",
   "ZSSM",
   "ZSSR",
   "ZSTX",
+  "ZSWA",
+  "ZSWF",
+  "ZSWH",
+  "ZSWY",
+  "ZUMT",
   "ZUTR",
+  "ZUWS",
+  "ZUWX",
+  "ZUXC",
   "ZWHZ",
   "ZWRQ",
   "ZWTC",
@@ -2583,6 +2884,6 @@
   "ZWTS",
   "ZYTN"
  ],
- "maj": "2026-12-09 20:54 UTC",
- "etat": "rattrapage en cours"
+ "maj": "2026-12-09 23:08 UTC",
+ "etat": "complet"
 }
