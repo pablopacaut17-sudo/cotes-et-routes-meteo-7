@@ -2643,7 +2643,7 @@
  "restants": 0,
  "fichiers": 8186,
  "bulletins": 72312221,
- "taille_mo": 937.4,
+ "taille_mo": 937.5,
  "plein": false,
  "sans_donnees": [
   "AGGL",
@@ -2884,6 +2884,6 @@
   "ZWTS",
   "ZYTN"
  ],
- "maj": "2026-12-10 02:17 UTC",
+ "maj": "2026-12-10 03:24 UTC",
  "etat": "complet"
 }
