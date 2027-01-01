@@ -72,7 +72,8 @@
    2004,
    2002,
    2001,
-   2000
+   2000,
+   2027
   ],
   "WATG": [
    2026
@@ -2640,9 +2641,9 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
  "aeroports_ranges": 363,
- "aeroports_restants": 255,
- "restants": 255,
- "fichiers": 8293,
+ "aeroports_restants": 130,
+ "restants": 130,
+ "fichiers": 8417,
  "bulletins": 72312225,
  "taille_mo": 940.4,
  "plein": false,
@@ -2885,6 +2886,6 @@
   "ZWTS",
   "ZYTN"
  ],
- "maj": "2027-01-01 06:36 UTC",
+ "maj": "2027-01-01 09:07 UTC",
  "etat": "rattrapage en cours"
 }
