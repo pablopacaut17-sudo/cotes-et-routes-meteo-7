@@ -305,7 +305,8 @@
    2017,
    2016,
    2015,
-   2014
+   2014,
+   2027
   ],
   "UESK": [
    2026
@@ -2641,8 +2642,8 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
  "aeroports_ranges": 363,
- "aeroports_restants": 114,
- "restants": 114,
+ "aeroports_restants": 113,
+ "restants": 113,
  "fichiers": 8434,
  "bulletins": 72312415,
  "taille_mo": 940.5,
@@ -2886,6 +2887,6 @@
   "ZWTS",
   "ZYTN"
  ],
- "maj": "2027-01-02 07:58 UTC",
+ "maj": "2027-01-02 10:30 UTC",
  "etat": "rattrapage en cours"
 }
